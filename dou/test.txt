@@ -1,0 +1,7 @@
+int main(){
+  Afficher(f());
+}
+
+int f(){
+  retourner 42;
+}
